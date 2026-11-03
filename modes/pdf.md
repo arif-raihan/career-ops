@@ -2,7 +2,7 @@
 
 ## Pipeline completo
 
-1. Lee `cv.md` como fuentes de verdad
+1. Lee `cv.md` como fuentes de verdad (experience, education, certifications, projects). Then detect the role archetype and read its `cv_variant` from `config/profile.yml` (`cv-project-manager.md` for Project/Program roles, `cv-product.md` for Product/AI/Forward Deployed roles): use that file's Headline, Profile Summary and Skill Summary as the starting point, then tailor to the JD. Never invent facts that are not in `cv.md`.
 2. Pide al usuario el JD si no está en contexto (texto o URL)
 3. Extrae 15-20 keywords del JD
 4. Detecta idioma del JD → idioma del CV (EN default)

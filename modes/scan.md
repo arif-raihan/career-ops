@@ -79,6 +79,8 @@ Los niveles son aditivos — se ejecutan todos, los resultados se mezclan y dedu
       - **company**: después del " @ " en el título, o extraer del dominio/path
    c. Acumular en lista de candidatos (dedup con Nivel 1+2)
 
+5b. **Employer exclusion gate (runs BEFORE title filter):** read `employer_exclusions` from `portals.yml`. Drop every candidate whose company is in an excluded sector (banks, insurance, conventional lending, alcohol/gambling/tobacco etc.), including companies found through `search_queries`. Companies in `review_before_applying` are kept but tagged `[REVIEW: sector]` in `pipeline.md`. Log dropped ones in `scan-history.tsv` so they are not re-checked.
+
 6. **Filtrar por título** usando `title_filter` de `portals.yml`:
    - Al menos 1 keyword de `positive` debe aparecer en el título (case-insensitive)
    - 0 keywords de `negative` deben aparecer

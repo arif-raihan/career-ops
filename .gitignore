@@ -32,3 +32,8 @@ node_modules/
 .claude/settings.local.json
 .claude/memory/
 career-dashboard
+
+# CVs contain personal contact details
+cv.md
+cv-product.md
+cv-project-manager.md

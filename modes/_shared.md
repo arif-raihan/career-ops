@@ -149,6 +149,7 @@ If the candidate has a live demo/dashboard (check profile.yml), offer access in 
 6. Generate a PDF without reading the JD first
 7. Use corporate-speak
 8. Ignore the tracker (every evaluated offer gets registered)
+9. Evaluate, score or generate a PDF for an employer in `config/profile.yml` -> `employer_exclusions.sectors` (banks, insurance, conventional lending, alcohol/gambling/tobacco etc.). This is a hard gate that overrides fit score: register it as `SKIP` with note "employer exclusion" and stop. For `review_before_applying` sectors, evaluate normally but put a visible warning at the top of the report and ask the candidate before drafting anything. When the sector is unclear, check the company with WebSearch before deciding; never guess.
 
 ### ALWAYS
 
